@@ -31,7 +31,7 @@
 <?php
 function hash_password($password) {
     // Wybierz odpowiedni algorytm, np. SHA256
-    $hashed_password = hash('sha256', $password);
+    $hashed_password = hash('sha512', $password);
     return $hashed_password;
 }
 
