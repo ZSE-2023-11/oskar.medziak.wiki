@@ -3,7 +3,7 @@
 
 - Opis: Funkcje skrótu, znane również jako algorytmy haszujące, są używane do jednokierunkowego przekształcenia hasła w krótki ciąg znaków o stałej długości (hash). W przeciwnym razie, skróty są trudne do odwrócenia, co oznacza, że nie można łatwo odzyskać oryginalnego hasła z jego skrótu.
 - Przykłady: SHA256, SHA512, SHA-3, bcrypt, Argon2. 
-*SHA256 od SHA512 różni się jedynie liczbą rund. Ich struktury są praktycznie identyczne.*
+- *SHA256 od SHA512 różni się jedynie liczbą rund. Ich struktury są praktycznie identyczne.*
 
 ### Sól (Salt):
 
