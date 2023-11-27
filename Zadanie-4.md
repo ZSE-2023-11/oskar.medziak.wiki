@@ -43,7 +43,7 @@ function check_password($entered_password, $stored_password) {
 }
 ?>
 ```
-### Kod do sprwadzenia hashowanego hasła.
+### Kod do sprawdzenia hashowanego hasła.
 ```php
 <?php
 // Przykład użycia:
